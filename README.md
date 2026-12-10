@@ -17,6 +17,9 @@ https://rockysundar.github.io/technical-seo-portfolio/
 
 Screaming Frog, Google Search Console, Google Analytics, Google Tag Manager, PageSpeed Insights, Semrush
 
+## Experience
+On-page SEO, Technical SEO, Off-page SEO and Shopify SEO
+
 ## Author
 
-Rathakrishnan G
+Rathakrishnan G 
