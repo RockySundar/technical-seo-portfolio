@@ -286,9 +286,18 @@ section[id] {
   letter-spacing: -0.5px;
   color: var(--text-primary);
   display: flex;
-  align-items: baseline;
+  align-items: center; /* Changed from baseline to center */
+  gap: 8px;            /* Added to create space between text and icon */
   flex-shrink: 0;
   white-space: nowrap;
+}
+
+.brand-icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  display: block;      /* Changed from vertical-align to display block */
+  /* vertical-align: middle; -> Remove this, it's not needed in flexbox */
 }
 
 .brand span {
