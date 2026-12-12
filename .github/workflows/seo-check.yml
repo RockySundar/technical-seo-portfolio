@@ -1,0 +1,22 @@
+name: SEO Check
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  seo-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+      - name: robots.txt exists
+        run: test -f robots.txt
+      - name: sitemap.xml exists
+        run: test -f sitemap.xml
+      - name: Title tag exists
+        run: grep -q "<title>" index.html
+      - name: Meta description exists
+        run: grep -q 'name="description"' index.html
+      - name: Canonical tag exists
+        run: grep -q 'rel="canonical"' index.html
